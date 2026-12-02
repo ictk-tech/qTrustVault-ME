@@ -24,9 +24,9 @@ M.2 2230 E-key HSM (Hardware Security Module) — `IM20001-MRC04-3`
 
 | 언어 / Language | 문서 (PDF) | 개정 / Revision | 상태 / Status |
 | --- | --- | --- | --- |
-| 한국어 | [qtrust-vault-me-pkcs11-reference-guide-kr_v1.3.pdf](reference-guide/qtrust-vault-me-pkcs11-reference-guide-kr_v1.3.pdf) | 1.3 (2026-11-24) | Release |
-| English | [qtrust-vault-me-pkcs11-reference-guide-en_v1.3.pdf](reference-guide/qtrust-vault-me-pkcs11-reference-guide-en_v1.3.pdf) | 1.3 (2026-11-24) | Release |
-| 日本語 | [qtrust-vault-me-pkcs11-reference-guide-jp_v1.3.pdf](reference-guide/qtrust-vault-me-pkcs11-reference-guide-jp_v1.3.pdf) | 1.3 (2026-11-24) | Release |
+| 한국어 | [qtrust-vault-me-pkcs11-reference-guide-kr_v1.4.pdf](reference-guide/qtrust-vault-me-pkcs11-reference-guide-kr_v1.4.pdf) | 1.4 (2026-12-01) | Release |
+| English | [qtrust-vault-me-pkcs11-reference-guide-en_v1.4.pdf](reference-guide/qtrust-vault-me-pkcs11-reference-guide-en_v1.4.pdf) | 1.4 (2026-12-01) | Release |
+| 日本語 | [qtrust-vault-me-pkcs11-reference-guide-jp_v1.4.pdf](reference-guide/qtrust-vault-me-pkcs11-reference-guide-jp_v1.4.pdf) | 1.4 (2026-12-01) | Release |
 
 ### 오픈소스 고지 / Open Source Notices / オープンソース通知
 
