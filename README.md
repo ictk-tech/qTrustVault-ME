@@ -26,21 +26,47 @@ ICTK 제품 문서 / Product documentation / 製品ドキュメント
 | English | [qtrust-vault-me-pkcs11-reference-guide-en_v1.4.pdf](reference-guide/qtrust-vault-me-pkcs11-reference-guide-en_v1.4.pdf) | 1.4 (2026-12-01) | Release |
 | 日本語 | [qtrust-vault-me-pkcs11-reference-guide-jp_v1.4.pdf](reference-guide/qtrust-vault-me-pkcs11-reference-guide-jp_v1.4.pdf) | 1.4 (2026-12-01) | Release |
 
-## 오픈소스 고지 / Open Source Notices / オープンソース通知
+## 라이브러리 / Library / ライブラリ
 
-제품에 포함된 제3자 소프트웨어의 저작권 표시와 라이선스 조건입니다 — 모듈 펌웨어, 부트로더, PKCS#11 라이브러리, 클라이언트 프로그램 전부를 다룹니다.
-Copyright notices and licence terms for the third-party software in this product — covering the module firmware, the bootloader, the PKCS#11 library and the client program.
-製品に含まれるサードパーティソフトウェアの著作権表示とライセンス条件です — モジュールファームウェア、ブートローダ、PKCS#11 ライブラリ、クライアントプログラムのすべてを対象とします。
+애플리케이션에 연결해 쓰는 PKCS#11 v2.40 라이브러리입니다. 헤더와 서드파티 고지가 함께 들어 있습니다.
+The PKCS#11 v2.40 library you link your own application against. The headers and the third-party notices come with it.
+アプリケーションから利用する PKCS#11 v2.40 ライブラリです。ヘッダとサードパーティ通知が同梱されています。
 
-| 문서 (PDF) | 개정 / Revision | 상태 / Status |
+| 대상 / Platform | 파일 / File | 버전 / Version |
 | --- | --- | --- |
-| [qtrust-vault-me-oss-notices_v1.1.pdf](oss-notices/qtrust-vault-me-oss-notices_v1.1.pdf) | 1.1 (2026-11-24) | Release |
+| Windows x64 | `qtrust-vault-me-pkcs11-win-x64_v1.5.zip` | 1.5 |
+| Windows x86 | `qtrust-vault-me-pkcs11-win-x86_v1.5.zip` | 1.5 |
+| Linux x86_64 | `qtrustvault-linux-1.0.tar.gz` | 1.5 |
+
+→ [릴리스 v1.5 / Release v1.5 / リリース v1.5](../../releases/tag/v1.5)
 
 ## 소프트웨어 / Software / ソフトウェア
 
-PKCS#11 라이브러리(Windows x64·x86, Linux x86_64)와 클라이언트 프로그램은 [Releases](../../releases/latest) 에서 받습니다.  
-PKCS#11 libraries (Windows x64/x86, Linux x86_64) and the client program are available from [Releases](../../releases/latest).  
-PKCS#11 ライブラリ(Windows x64/x86、Linux x86_64)とクライアントプログラムは [Releases](../../releases/latest) から入手できます。
+바로 설치해 쓰는 사용자용 프로그램입니다. Windows 64비트·32비트 설치 프로그램으로 제공합니다.
+Ready-to-install user programs, as Windows 64-bit and 32-bit installers.
+そのままインストールして使うユーザープログラムです。Windows 64 ビット・32 ビットのインストーラで提供します。
+
+| 프로그램 / Program | 대상 / Target | 파일 / File |
+| --- | --- | --- |
+| PKCS#11 Client | Windows x64 | `qtrust-vault-me-pkcs11-client-win-x64_v1.0.0_setup.exe` |
+| PKCS#11 Client | Windows x86 | `qtrust-vault-me-pkcs11-client-win-x86_v1.0.0_setup.exe` |
+| Master Key Setup Tool | Windows x64 | `qtrust-vault-me-masterkey-setup-tool-win-x64_v1.0.0_setup.exe` |
+| Master Key Setup Tool | Windows x86 | `qtrust-vault-me-masterkey-setup-tool-win-x86_v1.0.0_setup.exe` |
+
+→ [릴리스 tools-v1.0.0 / Release tools-v1.0.0 / リリース tools-v1.0.0](../../releases/tag/tools-v1.0.0)
+
+PKCS#11 Client 설치 프로그램에는 PKCS#11 라이브러리가 들어 있으므로 위 라이브러리를 따로 받을 필요가 없습니다. 필요 환경은 Windows 10 이상과 .NET Framework 4.8 이며, UART 드라이버는 따로 설치해야 합니다 (Reference Guide 2.2 절).
+The PKCS#11 Client installer carries the library, so there is no need to download it separately. It needs Windows 10 or later and .NET Framework 4.8; the UART driver is a separate install (Reference Guide 2.2).
+PKCS#11 Client のインストーラにはライブラリが含まれているため、上記ライブラリを別途入手する必要はありません。必要環境は Windows 10 以降と .NET Framework 4.8 で、UART ドライバは別途インストールが必要です(Reference Guide 2.2 節)。
+
+## 오픈소스 고지 / Open Source Notices / オープンソース通知
+
+제품에 포함된 제3자 소프트웨어의 저작권 표시와 라이선스 조건입니다 — 모듈 펌웨어, 부트로더, PKCS#11 라이브러리, 사용자용 프로그램 전부를 다룹니다.
+Copyright notices and licence terms for the third-party software in this product — covering the module firmware, the bootloader, the PKCS#11 library and the user programs.
+製品に含まれるサードパーティソフトウェアの著作権表示とライセンス条件です — モジュールファームウェア、ブートローダ、PKCS#11 ライブラリ、ユーザープログラムのすべてを対象とします。
+
+- [qtrust-vault-me-oss-notices_v1.1.pdf](oss-notices/qtrust-vault-me-oss-notices_v1.1.pdf) — 1.1 (2026-11-24), Release — 제품 전체 / the whole product / 製品全体
+- `THIRD_PARTY_NOTICES.txt` ([릴리스 v1.5 / Release v1.5 / リリース v1.5](../../releases/tag/v1.5)) — 라이브러리 패키지만 해당 / the library package only / ライブラリパッケージのみ
 
 ---
 
