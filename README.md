@@ -48,12 +48,17 @@ Ready-to-install user programs, as Windows 64-bit and 32-bit installers.
 
 | 프로그램 / Program | 대상 / Target | 파일 / File |
 | --- | --- | --- |
-| PKCS#11 Client | Windows x64 | `qtrust-vault-me-pkcs11-client-win-x64_v1.0.0_setup.exe` |
-| PKCS#11 Client | Windows x86 | `qtrust-vault-me-pkcs11-client-win-x86_v1.0.0_setup.exe` |
-| Master Key Setup Tool | Windows x64 | `qtrust-vault-me-masterkey-setup-tool-win-x64_v1.0.0_setup.exe` |
-| Master Key Setup Tool | Windows x86 | `qtrust-vault-me-masterkey-setup-tool-win-x86_v1.0.0_setup.exe` |
+| PKCS#11 Client | Windows x64 | `qtrust-vault-me-pkcs11-client-win-x64_v1.1.0_setup.exe` |
+| PKCS#11 Client | Windows x86 | `qtrust-vault-me-pkcs11-client-win-x86_v1.1.0_setup.exe` |
+| Master Key Setup Tool | Windows x64 | `qtrust-vault-me-masterkey-setup-tool-win-x64_v1.1.0_setup.exe` |
+| Master Key Setup Tool | Windows x86 | `qtrust-vault-me-masterkey-setup-tool-win-x86_v1.1.0_setup.exe` |
+| Firmware Updater | Windows x64 · x86 | `qtrust-vault-me-firmware-updater_v1.1.0_setup.exe` |
 
-→ [릴리스 tools-v1.0.0 / Release tools-v1.0.0 / リリース tools-v1.0.0](../../releases/tag/tools-v1.0.0)
+→ [릴리스 tools-v1.1.0 / Release tools-v1.1.0 / リリース tools-v1.1.0](../../releases/tag/tools-v1.1.0)
+
+Firmware Updater 설치 프로그램에는 모듈 펌웨어 1.3.0 이 들어 있습니다. 이미지 단독 `vault_tac_app_1.3.0_44B15F34.qvfw` 도 같은 릴리스에 있습니다. 업데이트가 실패해도 모듈은 쓰던 펌웨어로 동작하며 키·PIN·마스터 키는 유지됩니다.
+The Firmware Updater installer carries the module firmware 1.3.0. The image on its own, `vault_tac_app_1.3.0_44B15F34.qvfw`, is in the same release. A failed update leaves the module running the firmware it had, and the keys, PIN and master key are kept.
+Firmware Updater にはモジュールのファームウェア 1.3.0 が同梱されています。イメージ単体 `vault_tac_app_1.3.0_44B15F34.qvfw` も同じリリースにあります。更新に失敗してもモジュールは従来のファームウェアで動作し、鍵・PIN・マスターキーは保持されます。
 
 PKCS#11 Client 설치 프로그램에는 PKCS#11 라이브러리가 들어 있으므로 위 라이브러리를 따로 받을 필요가 없습니다. 필요 환경은 Windows 10 이상과 .NET Framework 4.8 이며, UART 드라이버는 따로 설치해야 합니다 (Reference Guide 2.2 절).
 The PKCS#11 Client installer carries the library, so there is no need to download it separately. It needs Windows 10 or later and .NET Framework 4.8; the UART driver is a separate install (Reference Guide 2.2).
