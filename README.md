@@ -22,9 +22,9 @@ ICTK 제품 문서 / Product documentation / 製品ドキュメント
 
 | 언어 / Language | 문서 (PDF) | 개정 / Revision | 상태 / Status |
 | --- | --- | --- | --- |
-| 한국어 | [qtrust-vault-me-pkcs11-reference-guide-kr_v1.4.pdf](reference-guide/qtrust-vault-me-pkcs11-reference-guide-kr_v1.4.pdf) | 1.4 (2026-12-01) | Release |
-| English | [qtrust-vault-me-pkcs11-reference-guide-en_v1.4.pdf](reference-guide/qtrust-vault-me-pkcs11-reference-guide-en_v1.4.pdf) | 1.4 (2026-12-01) | Release |
-| 日本語 | [qtrust-vault-me-pkcs11-reference-guide-jp_v1.4.pdf](reference-guide/qtrust-vault-me-pkcs11-reference-guide-jp_v1.4.pdf) | 1.4 (2026-12-01) | Release |
+| 한국어 | [qtrust-vault-me-pkcs11-reference-guide-kr_v1.5.pdf](reference-guide/qtrust-vault-me-pkcs11-reference-guide-kr_v1.5.pdf) | 1.5 (2026-12-18) | Release |
+| English | [qtrust-vault-me-pkcs11-reference-guide-en_v1.5.pdf](reference-guide/qtrust-vault-me-pkcs11-reference-guide-en_v1.5.pdf) | 1.5 (2026-12-18) | Release |
+| 日本語 | [qtrust-vault-me-pkcs11-reference-guide-jp_v1.5.pdf](reference-guide/qtrust-vault-me-pkcs11-reference-guide-jp_v1.5.pdf) | 1.5 (2026-12-18) | Release |
 
 ## 라이브러리 / Library / ライブラリ
 
@@ -34,11 +34,11 @@ The PKCS#11 v2.40 library you link your own application against. The headers and
 
 | 대상 / Platform | 파일 / File | 버전 / Version |
 | --- | --- | --- |
-| Windows x64 | `qtrust-vault-me-pkcs11-win-x64_v1.5.zip` | 1.5 |
-| Windows x86 | `qtrust-vault-me-pkcs11-win-x86_v1.5.zip` | 1.5 |
-| Linux x86_64 | `qtrustvault-linux-1.0.tar.gz` | 1.5 |
+| Windows x64 | `qtrust-vault-me-pkcs11-win-x64_v1.6.zip` | 1.6 |
+| Windows x86 | `qtrust-vault-me-pkcs11-win-x86_v1.6.zip` | 1.6 |
+| Linux x86_64 | `qtrustvault-linux-1.0.tar.gz` | 1.5 — `CKA_LABEL` 검색 미포함 / no `CKA_LABEL` search / `CKA_LABEL` 検索なし |
 
-→ [릴리스 v1.5 / Release v1.5 / リリース v1.5](../../releases/tag/v1.5)
+→ [릴리스 v1.6 / Release v1.6 / リリース v1.6](../../releases/tag/v1.6)
 
 ## 소프트웨어 / Software / ソフトウェア
 
@@ -66,7 +66,7 @@ Copyright notices and licence terms for the third-party software in this product
 製品に含まれるサードパーティソフトウェアの著作権表示とライセンス条件です — モジュールファームウェア、ブートローダ、PKCS#11 ライブラリ、ユーザープログラムのすべてを対象とします。
 
 - [qtrust-vault-me-oss-notices_v1.1.pdf](oss-notices/qtrust-vault-me-oss-notices_v1.1.pdf) — 1.1 (2026-11-24), Release — 제품 전체 / the whole product / 製品全体
-- `THIRD_PARTY_NOTICES.txt` ([릴리스 v1.5 / Release v1.5 / リリース v1.5](../../releases/tag/v1.5)) — 라이브러리 패키지만 해당 / the library package only / ライブラリパッケージのみ
+- `THIRD_PARTY_NOTICES.txt` ([릴리스 v1.6 / Release v1.6 / リリース v1.6](../../releases/tag/v1.6)) — 라이브러리 패키지만 해당 / the library package only / ライブラリパッケージのみ
 
 ---
 
