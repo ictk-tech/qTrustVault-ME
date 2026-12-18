@@ -36,7 +36,7 @@ The PKCS#11 v2.40 library you link your own application against. The headers and
 | --- | --- | --- |
 | Windows x64 | `qtrust-vault-me-pkcs11-win-x64_v1.6.zip` | 1.6 |
 | Windows x86 | `qtrust-vault-me-pkcs11-win-x86_v1.6.zip` | 1.6 |
-| Linux x86_64 | `qtrustvault-linux-1.0.tar.gz` | 1.5 — `CKA_LABEL` 검색 미포함 / no `CKA_LABEL` search / `CKA_LABEL` 検索なし |
+| Linux x86_64 | `qtrustvault-linux-1.1.tar.gz` | 1.6 |
 
 → [릴리스 v1.6 / Release v1.6 / リリース v1.6](../../releases/tag/v1.6)
 
